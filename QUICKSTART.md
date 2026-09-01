@@ -12,7 +12,6 @@ Assumes the stack from [`README.md`](README.md) is already running on
 Confirm the relay is up and answering:
 
 ```bash
-cd /path/to/buzzai-local
 docker compose ps                                   # all services healthy
 curl -fsS http://127.0.0.1:8080/_liveness           # -> ok
 ```
@@ -128,11 +127,7 @@ Then in the app:
    (If you already landed on "Membership required", that screen has an import
    field too.)
 2. Paste the `nsec1…` value.
-3. Confirm the app shows the matching npub:
-
-   ```
-   npub1…
-   ```
+3. Confirm the app shows the matching npub in your profile.
 
 That npub is public and safe to share. The `nsec` is not — it is your login.
 
